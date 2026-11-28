@@ -528,5 +528,34 @@ const stockGuimacar = [
             "img/CapturNovo/8.jpg",
             "img/CapturNovo/9.jpg"
         ]
-    },
+    }, 
+
+    {
+        id: 24,
+        marca: "Mercedes-Benz",
+        destaque: false,
+        modelo: "Class A 180 D Sensation",
+        preco: "14.500 €",
+        mes: "03/2017",
+        kms: "186.000",
+        combustivel: "Gasóleo",
+        cilindrada: "1500",
+        potencia: "109 Cv",
+        fotos: [
+            "img/Mercedes/1.webp",
+            "img/Mercedes/2.webp",
+            "img/Mercedes/3.webp",
+            "img/Mercedes/4.webp",
+            "img/Mercedes/5.webp",
+            "img/Mercedes/6.webp",
+            "img/Mercedes/7.webp",
+            "img/Mercedes/8.webp",
+            "img/Mercedes/9.webp",
+            "img/Mercedes/10.webp",
+            "img/Mercedes/11.webp",
+            "img/Mercedes/12.webp",
+            "img/Mercedes/13.webp"
+        ]
+    }
 ];
+
